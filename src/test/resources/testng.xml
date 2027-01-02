@@ -7,6 +7,7 @@
       <class name="com.lifeshield.testcases.TC_001_AddCustomer"/>
       <class name="com.lifeshield.testcases.TC_004_RejectMobileNumber"/>
       <class name="com.lifeshield.testcases.TC_002_EditCustomer"/>
+      <class name="com.lifeshield.testcases.TC_Demo"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

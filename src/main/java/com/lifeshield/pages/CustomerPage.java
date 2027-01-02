@@ -127,7 +127,7 @@ public class CustomerPage extends BasePage {
 		residentialAddress.sendKeys(ExcelLibrary.getStringDataFromCell("Customer_Onboarding",1,9));
 
 		wait.until(ExpectedConditions.visibilityOf(alternateContact));
-		alternateContact.sendKeys(ExcelLibrary.getStringDataFromCell("Customer_Onboarding",1,10));
+		alternateContact.sendKeys("9898008811");
 
 		try {
 			wait.until(ExpectedConditions.visibilityOf(saveCustomer));

@@ -6,7 +6,6 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Parameters;
 
-import com.lifeshield.base.*;
 import com.lifeshield.pages.LoginPage;
 
 public class BaseTest extends BasePage {
